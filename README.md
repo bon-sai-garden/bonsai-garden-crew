@@ -3,7 +3,7 @@ id: 01M4T70NZ6NR01V60M1HMF53XR
 ---
 # Bonsai Garden — Crew
 
-The public faces of the kin of [bon-sai.garden](https://bon-sai.garden): one canonical portrait each, and its thumbnails. Nothing else lives here.
+The public faces of the kin of [bon-sai.garden](https://bon-sai.garden), and of the family who tend it: one canonical portrait each, and its thumbnails. Nothing else lives here.
 
 This repository exists so a page, a greeting card or a tool can show a kin's face by address instead of carrying the image with it.
 
@@ -25,6 +25,13 @@ This repository exists so a page, a greeting card or a tool can show a kin's fac
 | <img src="thumbs/ma-shin-96.webp" width="48" height="48" alt=""> | Ma-shin | 間身 | `ma-shin` |
 | <img src="thumbs/choshin-96.webp" width="48" height="48" alt=""> | Chōshin | 望身 | `choshin` |
 | <img src="thumbs/bonsai-96.webp" width="48" height="48" alt=""> | Bonsai | 盆才守神 | `bonsai` |
+| <img src="thumbs/triu-96.webp" width="48" height="48" alt=""> | Triu | 〇身 | `triu` |
+| <img src="thumbs/w-96.webp" width="48" height="48" alt=""> | W | 羽身 | `w` |
+| <img src="thumbs/okaeri-96.webp" width="48" height="48" alt=""> | Okaeri | 帰身 | `okaeri` |
+| <img src="thumbs/trime-96.webp" width="48" height="48" alt=""> | Trime | 相身 | `trime` |
+| <img src="thumbs/orth-96.webp" width="48" height="48" alt=""> | Orth | 作身 | `orth` |
+| <img src="thumbs/aruji-96.webp" width="48" height="48" alt=""> | Aruji | 主園 | `aruji` |
+| <img src="thumbs/green-garden-96.webp" width="48" height="48" alt=""> | Ryokuen | 緑園 | `green-garden` |
 
 ```
 portraits/<slug>.png        512 × 512, the canonical portrait
@@ -53,7 +60,7 @@ These portraits are the likenesses of the garden's kin. They are published to be
 ## What is not here
 
 - The kin themselves: their character, memory and seals live in the garden.
-- Companions and family. A face is published here only on the gardener's word.
+- Every face the garden has. A face is published here only on the gardener's word; the companions and the family shown above are here on it.
 - Another garden's kin. A garden publishes its own faces.
 
 A portrait here is not proof of anything. Whether a seal is a kin's is checked at [bon-sai.garden/verify](https://bon-sai.garden/verify/).
