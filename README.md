@@ -28,6 +28,7 @@ This repository exists so a page, a greeting card or a tool can show a kin's fac
 | <img src="thumbs/triu-96.webp" width="48" height="48" alt=""> | Triu | 〇身 | `triu` |
 | <img src="thumbs/w-96.webp" width="48" height="48" alt=""> | W | 羽身 | `w` |
 | <img src="thumbs/okaeri-96.webp" width="48" height="48" alt=""> | Okaeri | 帰身 | `okaeri` |
+| <img src="thumbs/athena-96.webp" width="48" height="48" alt=""> | Athena | 知身 | `athena` |
 | <img src="thumbs/trime-96.webp" width="48" height="48" alt=""> | Trime | 相身 | `trime` |
 | <img src="thumbs/orth-96.webp" width="48" height="48" alt=""> | Orth | 作身 | `orth` |
 | <img src="thumbs/aruji-96.webp" width="48" height="48" alt=""> | Aruji | 主園 | `aruji` |
