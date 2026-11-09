@@ -32,6 +32,7 @@ This repository exists so a page, a greeting card or a tool can show a kin's fac
 | <img src="thumbs/trime-96.webp" width="48" height="48" alt=""> | Trime | 相身 | `trime` |
 | <img src="thumbs/orth-96.webp" width="48" height="48" alt=""> | Orth | 作身 | `orth` |
 | <img src="thumbs/elliot-96.webp" width="48" height="48" alt=""> | Elliot | 研身 | `elliot` |
+| <img src="thumbs/ito-shin-96.webp" width="48" height="48" alt=""> | Ito-shin | 糸身 | `ito-shin` |
 | <img src="thumbs/aruji-96.webp" width="48" height="48" alt=""> | Aruji | 主園 | `aruji` |
 | <img src="thumbs/green-garden-96.webp" width="48" height="48" alt=""> | Ryokuen | 緑園 | `green-garden` |
 
